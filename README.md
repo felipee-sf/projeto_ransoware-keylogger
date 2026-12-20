@@ -19,7 +19,7 @@ São 6 funções que permitem sua funcionalidade, a função principal que é ex
 <img width="1161" height="566" alt="WhatsApp Image 2026-12-20 at 4 19 55 PM" src="https://github.com/user-attachments/assets/b18e7efc-e8d5-43c0-a186-d581fe7379fd" />    
 <img width="1153" height="555" alt="WhatsApp Image 2026-12-20 at 4 192 55 PM" src="https://github.com/user-attachments/assets/5ff230ef-e08a-4e75-8a92-23c71a4031f9" />
 
-> prints dos resultados da criptografia: [dados_confi_crip.jpeg](./dados_confi_crip.jpeg) e [senhas_cript.jpeg](./senhas_cript.jpeg)
+> prints dos resultados da criptografia: [dados_confi_crip.jpeg](./imagens/dados_confi_crip.jpeg) e [senhas_cript.jpeg](./imagens/senhas_cript.jpeg)
 
 Já o programa [reverter.py](./reverter_cry.py) ele descriptografa os arquivos utilizando a chave gerada no primeiro programa, com 3 funções auxiliares e a principal, uma carrega a chave gerada anteriormente, outra usa a chave e descriptografa os arquivos criptografados que são encontrados pela terceira função de encontrar arquivos na pasta.
 
